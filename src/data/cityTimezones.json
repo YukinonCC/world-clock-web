@@ -1,0 +1,52 @@
+﻿[
+  {
+    "label": "上海",
+    "timezone": "Asia/Shanghai",
+    "searchTerms": ["上海", "shanghai", "中国", "china", "beijing", "北京"]
+  },
+  {
+    "label": "东京",
+    "timezone": "Asia/Tokyo",
+    "searchTerms": ["东京", "tokyo", "日本", "japan"]
+  },
+  {
+    "label": "新加坡",
+    "timezone": "Asia/Singapore",
+    "searchTerms": ["新加坡", "singapore"]
+  },
+  {
+    "label": "伦敦",
+    "timezone": "Europe/London",
+    "searchTerms": ["伦敦", "london", "英国", "uk"]
+  },
+  {
+    "label": "巴黎",
+    "timezone": "Europe/Paris",
+    "searchTerms": ["巴黎", "paris", "法国", "france"]
+  },
+  {
+    "label": "柏林",
+    "timezone": "Europe/Berlin",
+    "searchTerms": ["柏林", "berlin", "德国", "germany"]
+  },
+  {
+    "label": "纽约",
+    "timezone": "America/New_York",
+    "searchTerms": ["纽约", "new york", "nyc", "美国", "usa"]
+  },
+  {
+    "label": "洛杉矶",
+    "timezone": "America/Los_Angeles",
+    "searchTerms": ["洛杉矶", "los angeles", "la", "美国", "usa"]
+  },
+  {
+    "label": "多伦多",
+    "timezone": "America/Toronto",
+    "searchTerms": ["多伦多", "toronto", "加拿大", "canada"]
+  },
+  {
+    "label": "悉尼",
+    "timezone": "Australia/Sydney",
+    "searchTerms": ["悉尼", "sydney", "澳大利亚", "australia"]
+  }
+]
